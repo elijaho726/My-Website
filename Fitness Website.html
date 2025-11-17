@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Fitness website</title>
+        <style>
+            * {
+                margin:0;
+                scroll-behavior: smooth;
+                font-family:monospace;
+            }
+            header {
+                color:darkred;
+                background-color:rgb(57, 57, 57);
+                position:fixed;
+                width: 100%;
+                height: 75px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+
+            #WhyUs {
+                background-color:rgb(227, 50, 50);
+                color:khaki;
+                height: 500px;
+                padding-top: 70px;
+                background-image: linear-gradient(rgb(227, 50, 50),darkred);
+            }
+
+            #Videos {
+                background-color:darkred;
+                color:khaki;
+                height: 500px;
+                padding-top: 70px;
+                background-image: linear-gradient(darkred,crimson);
+            }
+
+            #Where {
+                background-color:crimson;
+                color:khaki;
+                height: 500px;
+                padding-top: 70px;
+                background-image: linear-gradient(crimson,firebrick)
+            }
+
+            #Motivation {
+                background-color:firebrick;
+                color:khaki;
+                height: 500px;
+                padding-top: 70px;
+            }
+
+            a {
+                color:khaki;
+                text-decoration: none;
+                font-size: 25px;
+                margin-right: 50px;
+            }
+
+            .VideoLayout {
+                display: flex;
+                justify-content: center;
+            }
+
+            .rounded-link {
+                display: inline-block;     
+                padding: 10px 20px;        
+                background-color: crimson; 
+                color: khaki;              
+                text-decoration: none;     
+                border-radius: 8px;
+                box-shadow: 5px 5px 5px black;
+            }
+
+            .rounded-link:hover {
+                background-color: darkred; 
+            }
+
+            h1 {
+                background-color:rgb(57, 57, 57);
+                width: 230px;
+                border-radius: 8px;
+                display: flex;
+                justify-content: center;
+                justify-self: center;
+            }
+
+            h2 {
+                padding: 5px 20px 5px;
+                background-color:rgb(57, 57, 57);
+                border-radius: 8px;
+                width: 1000px;
+                display: flex;
+                justify-content: baseline;
+                justify-self: center;
+                margin-left: 20px;
+                box-shadow: 10px 10px 5px black;
+            }
+
+            p {
+                color:rgb(227, 50, 50);
+            }
+
+            iframe {
+                border-radius: 20px;
+                display: flex;
+                margin:50px
+            }
+
+            audio {
+                padding-top: 20px;
+                color:crimson;
+                background: firebrick
+            }
+
+            img {
+                padding-top: 20px;
+                border-radius: 20px;
+                transition: transform 1s ease-in-out;
+                padding-left: 50px;
+            }
+
+            img:hover {
+                transform: rotate(360deg);
+            }
+
+            .supertext {
+                padding-left: 100px;
+                font-size: large;
+            }
+
+        </style>
+        <link rel="icon" type="image/x-icon"href="Favicon.ico">
+    </head>
+    <body>
+        <header>
+            <a href="#WhyUs" class="rounded-link"><b>Why Choose us?</b></a>
+            <a href="#Videos" class="rounded-link"><b>Videos</b></a>
+            <a href="#Where" class="rounded-link"><b>Where to find us</b></a>
+            <a href="#Motivation" class="rounded-link"><b>Motivation</b></a>
+
+        </header>
+
+        <main>
+            <div id="WhyUs">
+                <h1><i>Why Choose us?</i></h1>
+                <p>.</p>
+                <p>.</p>
+                <p>.</p>
+                <p>.</p>
+                <h2>Why should you choose us over many other competitors,<br>
+                     here are a few reasons Why.<br><br>1. you would get Swole.<br>
+                    2. you would be hot.<br>3. you would get better luck somehow.<br><br>
+                    these all sound like amazing reasons to me<br> (and they are!)</h2>
+            </div>
+
+            <div id="Videos">
+                <h1><i>Videos</i></h1>
+                <br>
+                <div class="VideoLayout">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/WDIpL0pjun0?si=HfBMR4W3fvXDrIGA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/uLVt6u15L98?si=EtLHh1ZowpLP7Y45" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/B-4NuNeIk3Q?si=Qnrisw7g3VNH6tAv&amp;start=101" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </div>
+
+            <div id="Where">
+                <h1><i>Where to find us</i></h1>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2948.044169798315!2d-71.02712162542745!3d42.36289793492464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e371007b6f40e5%3A0xce15bc6ab4544c6c!2zSmltbXkgSm9obuKAmXM!5e0!3m2!1sen!2sus!4v1762184910079!5m2!1sen!2sus" width="300" height="225" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <img src="Puekoko Bird.jpg" alt="Puekoko Bird" width="200" height="200">
+            </div>
+
+            <div id="Motivation">
+                <h1><i>Motivation</i></h1>
+                <audio controls>
+                    <source src="i-got-this-meme-sound.mp3" type="audio/mp3">
+                </audio>
+                <br><supertext>You Got This!</supertext>
+                <div id="Download_PDF">
+                    <a href="Go to my cool Gym.pdf" target="_blank"><u>Download Pamphlet</u></a>
+                </div>
+                <h3>We Belive in You!</h3>
+            </div>
+        </main>
+
+        <footer>
+            <subtext>&copy All Rights Reserved</subtext>
+        </footer>
+    </body>
+</html>
